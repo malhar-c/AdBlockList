@@ -1,0 +1,45 @@
+{
+  "name": "Custom AdGuard Home Master Blocklist",
+  "description": "Compiled, compressed, and deduplicated master blocklist for OpenWrt AdGuard Home.",
+  "sources": [
+    {
+      "name": "AdGuard DNS filter",
+      "source": "https://adguardteam.github.io/HostlistsRegistry/assets/filter_1.txt",
+      "type": "adblock"
+    },
+    {
+      "name": "uBlock₀ filters – Badware risks",
+      "source": "https://adguardteam.github.io/HostlistsRegistry/assets/filter_50.txt",
+      "type": "adblock"
+    },
+    {
+      "name": "HaGeZi Threat Intelligence Feed",
+      "source": "https://raw.githubusercontent.com/hagezi/dns-blocklists/main/adblock/tif.txt",
+      "type": "adblock"
+    },
+    {
+      "name": "OISD Blocklist Big",
+      "source": "https://adguardteam.github.io/HostlistsRegistry/assets/filter_27.txt",
+      "type": "adblock"
+    },
+    {
+      "name": "1Hosts (Xtra)",
+      "source": "https://adguardteam.github.io/HostlistsRegistry/assets/filter_70.txt",
+      "type": "adblock"
+    },
+    {
+      "name": "HaGeZi's Ultimate Blocklist",
+      "source": "https://adguardteam.github.io/HostlistsRegistry/assets/filter_49.txt",
+      "type": "adblock"
+    }
+  ],
+  "transformations": [
+    "RemoveComments",
+    "Compress",
+    "Validate",
+    "Deduplicate",
+    "TrimLines",
+    "RemoveEmptyLines",
+    "InsertFinalNewLine"
+  ]
+}
