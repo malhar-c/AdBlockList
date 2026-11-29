@@ -1,0 +1,4 @@
+! Personal allowlist — merged into the master blocklist on every build.
+! Add one exception rule per line to unblock a domain (and its subdomains), e.g.:
+!   @@||example.com^
+! Lines starting with "!" are comments.
