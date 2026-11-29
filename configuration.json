@@ -13,6 +13,16 @@
       "type": "adblock"
     },
     {
+      "name": "AdGuard DNS filter",
+      "source": "https://adguardteam.github.io/HostlistsRegistry/assets/filter_1.txt",
+      "type": "adblock"
+    },
+    {
+      "name": "OISD Blocklist Big",
+      "source": "https://adguardteam.github.io/HostlistsRegistry/assets/filter_27.txt",
+      "type": "adblock"
+    },
+    {
       "name": "uBlock₀ filters – Badware risks",
       "source": "https://adguardteam.github.io/HostlistsRegistry/assets/filter_50.txt",
       "type": "adblock"

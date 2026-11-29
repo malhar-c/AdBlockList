@@ -19,11 +19,13 @@ The compiled list lives on the `dist` branch, which is force-pushed as a single 
 | List | Why |
 |---|---|
 | HaGeZi Ultimate | Main ads / tracking / malware list |
+| AdGuard DNS filter | AdGuard's own ad/tracker list, low false positives (~+114k on top of HaGeZi) |
+| OISD Big | "Block, don't break" second opinion (~+43k on top of HaGeZi) |
 | HaGeZi TIF **Medium** | Threat intel. The full TIF has ~875k rules, too many for 500 MB of RAM |
 | uBlock₀ Badware risks | Small, scam / badware domains |
 | `allowlist.txt` | Your own exceptions |
 
-Dropped for size or overlap: 1Hosts Xtra (~666k unique, aggressive, false positives), full TIF, OISD Big (~80% overlap), AdGuard DNS filter (mostly covered by HaGeZi).
+Dropped for size: 1Hosts Xtra (~666k unique, aggressive, false positives) and full TIF (~876k). The current list is ~785k rules.
 
 ## Fixing false positives
 
