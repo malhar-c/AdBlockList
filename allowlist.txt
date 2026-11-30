@@ -1,4 +1,10 @@
 ! Personal allowlist — merged into the master blocklist on every build.
 ! Add one exception rule per line to unblock a domain (and its subdomains), e.g.:
 !   @@||example.com^
+!   @@||example.com^$important
 ! Lines starting with "!" are comments.
+
+@@||artemis.zee5.com^
+@@||openapi.tuyain.com^$client='192.168.0.9'
+@@||apigw.iotbing.com^$client='192.168.0.9'
+@@||apigw.tuyain.com^$client='192.168.0.9'
